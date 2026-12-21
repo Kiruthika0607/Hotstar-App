@@ -10,7 +10,7 @@
     <link rel="shortcut icon" href="./assets/img/favicon.ico" type="image/x-icon">
 
     <!-- ------------------ Title ------------------ -->
-    <title>Disney+ Hotstar - Watch TV Shows Online</title>
+    <title>netflix + Hotstar - Watch TV Shows Online</title>
 
     <!-- ------------------ Style Sheet ------------------ -->
     <link rel="stylesheet" href="./assets/css/style.css">
@@ -21,11 +21,11 @@
     <nav class="navbar">
         <img src="./assets/img/logo (1).svg" class="logo" alt="Logo">
         <ul class="nav-links">
-            <li class="nav-items"><a href="#">TV</a></li>
-            <li class="nav-items"><a href="#">CINEMAS</a></li>
-            <li class="nav-items"><a href="#">   good</a></li>
-            <li class="nav-items"><a href="#">Premium</a></li>
-            <li class="nav-items"><a href="#">Disney+</a></li>
+            <li class="nav-items"><a href="#">Kandhu</a></li>
+            <li class="nav-items"><a href="#">Lekha</a></li>
+            <li class="nav-items"><a href="#">  Kichu/a></li>
+            <li class="nav-items"><a href="#">Mahi</a></li>
+            <li class="nav-items"><a href="#">Mega</a></li>
             <li class="icon"><a href="#"></a></li>
         </ul>
 
