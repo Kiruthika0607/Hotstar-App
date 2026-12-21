@@ -21,11 +21,11 @@
     <nav class="navbar">
         <img src="./assets/img/logo (1).svg" class="logo" alt="Logo">
         <ul class="nav-links">
-            <li class="nav-items"><a href="#">Kandhu</a></li>
-            <li class="nav-items"><a href="#">Lekha</a></li>
-            <li class="nav-items"><a href="#">  Kichu</a></li>
-            <li class="nav-items"><a href="#">Mahi</a></li>
-            <li class="nav-items"><a href="#">Mega</a></li>
+            <li class="nav-items"><a href="#">kichu's TV</a></li>
+            <li class="nav-items"><a href="#">Lekha's CINEMA</a></li>
+            <li class="nav-items"><a href="#">  Kandhu's SHOW</a></li>
+            <li class="nav-items"><a href="#">Mahi's SERIAL</a></li>
+            <li class="nav-items"><a href="#">Mega's WEB SERIES</a></li>
             <li class="icon"><a href="#"></a></li>
         </ul>
 
